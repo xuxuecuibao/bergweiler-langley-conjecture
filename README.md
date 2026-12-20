@@ -88,8 +88,7 @@ Indeed, $\delta(\infty,f)=1$ excludes the other alternative in Langley's theorem
 For transcendental entire $f$ of order less than one, the numerator $\Delta_c f$ is itself transcendental entire of order less than one. Hadamard factorization therefore gives infinitely many zeros of $\Delta_c f$. How many survive division depends on the local identity
 
 $$
-\operatorname{ord}_a G_c
-=\operatorname{ord}_a(\Delta_c f)-\operatorname{ord}_a f,
+\mathrm{ord}_a(G_c)=\mathrm{ord}_a(\Delta_c f)-\mathrm{ord}_a(f),
 $$
 
 where poles have negative order. A zero can be lost only when $f(a)=f(a+c)=0$. If both $\Delta_c f$ and $f$ have a simple zero at $a$, the continued quotient is nonzero there.
